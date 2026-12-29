@@ -1,0 +1,7 @@
+credentials.pkrvars.hcl
+*.pem
+packer_cache/
+.packer.d/
+manifest.json
+logs/
+*.ovpn
