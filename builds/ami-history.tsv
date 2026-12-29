@@ -5,3 +5,10 @@
 2026-12-29 17:21	build #2	rocky	ami-060d962919465bab0	openvpn=2.7.10
 2026-12-29 17:21	build #2	suse	ami-0f71694e70541c475	openvpn=2.6.10
 2026-12-29 17:21	build #2	ubuntu	ami-07442b9ecafffaba0	openvpn=2.7.10
+2026-12-29 19:55	build #3	alma	ami-0bf3057b7adf7585c	openvpn=2.7.10
+2026-12-29 19:55	build #3	debian	ami-098dc38bfa26940e4	openvpn=2.7.10
+2026-12-29 19:55	build #3	fedora	ami-066705686bc512a98	openvpn=2.7.10
+2026-12-29 19:55	build #3	rhel	ami-007da82664c34906d	openvpn=2.7.10
+2026-12-29 19:55	build #3	rocky	ami-00fd61f2c459dee3d	openvpn=2.7.10
+2026-12-29 19:55	build #3	suse	ami-0ef1897191602c2d7	openvpn=2.6.10
+2026-12-29 19:55	build #3	ubuntu	ami-02760abeb70a57518	openvpn=2.7.10
