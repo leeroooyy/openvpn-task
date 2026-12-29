@@ -1,4 +1,4 @@
-	#!/bin/bash
+#!/bin/bash
 set -euo pipefail
 
 CREDS_DIR=/root/OpenVPN_creds
